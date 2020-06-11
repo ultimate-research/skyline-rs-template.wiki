@@ -12,4 +12,4 @@ No experience programming? [Introduction for non-programmers](https://github.com
 
 Programmer but unfamiliar with Rust? [Introductions for non-Rustaceans](https://github.com/ultimate-research/skyline-rs-template/wiki/1b.-Introduction-for-programmers)
 
-Familiar with Rust? Skip to [Getting started with Skyline](https://github.com/ultimate-research/skyline-rs-template/wiki/Setup)
+Familiar with Rust? Skip to [https://github.com/ultimate-research/skyline-rs-template/wiki/2.-Setup)
