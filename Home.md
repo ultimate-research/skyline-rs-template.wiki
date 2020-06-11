@@ -8,8 +8,8 @@ Some additional resources to use alongside this tutorial:
 
 ### Where do I begin?
 
-No experience programming? [Introduction for non-programmers]() (TODO)
+No experience programming? [Introduction for non-programmers](https://github.com/ultimate-research/skyline-rs-template/wiki/Introduction-for-Non-Programmers)
 
-Programmer but unfamiliar with Rust? [Introductions for non-Rustaceans]() (TODO)
+Programmer but unfamiliar with Rust? [Introductions for non-Rustaceans](https://github.com/ultimate-research/skyline-rs-template/wiki/Introduction-for-programmers)
 
-Familiar with Rust? Skip to [Getting started with Skyline]() (TODO)
+Familiar with Rust? Skip to [Getting started with Skyline](https://github.com/ultimate-research/skyline-rs-template/wiki/Setup)
