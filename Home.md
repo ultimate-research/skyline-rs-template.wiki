@@ -10,6 +10,6 @@ Some additional resources to use alongside this tutorial:
 
 No experience programming? [Introduction for non-programmers](https://github.com/ultimate-research/skyline-rs-template/wiki/1a.-Introduction-for-Non-Programmers)
 
-Programmer but unfamiliar with Rust? [Introductions for non-Rustaceans](https://github.com/ultimate-research/skyline-rs-template/wiki/Introduction-for-programmers)
+Programmer but unfamiliar with Rust? [Introductions for non-Rustaceans](https://github.com/ultimate-research/skyline-rs-template/wiki/1b.-Introduction-for-programmers)
 
 Familiar with Rust? Skip to [Getting started with Skyline](https://github.com/ultimate-research/skyline-rs-template/wiki/Setup)
