@@ -21,3 +21,9 @@ let z: u8 = rng.gen(); // generates a random 8 bit integer
 ```
 
 For more information on using `rand`, see the [rust cookbook page](https://rust-lang-nursery.github.io/rust-cookbook/algorithms/randomness.html) or the [documentation](https://docs.rs/rand/) for it.
+
+***
+
+#### How this works
+
+Rust allows "dependency patching" to allow you to replace a dependency of a crate you use with your own version of that dependency. For more information, see the [the cargo reference page](https://doc.rust-lang.org/cargo/reference/overriding-dependencies.html#the-patch-section)
